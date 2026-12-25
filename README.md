@@ -47,7 +47,7 @@
 <!-- CONTRIBUTION HEATMAP -->
 <h3 align="center">💜 Live Contribution Heatmap</h3>
 <p align="center">
-  <img src="https://ghchart.rshah.org/7c3aed/ameena-begum1" width="100%" alt="GitHub Contribution Heatmap" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ameena-begum1&bg_color=0d1117&color=c084fc&line=a855f7&point=f3e8ff&area=true&area_color=5b21b6&hide_border=true" width="100%" alt="GitHub Contribution Heatmap" />
 </p>
 
 <br/>
