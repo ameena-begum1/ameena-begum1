@@ -8,25 +8,25 @@
 <!-- SOCIAL LINKS -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ameena-begum-3a8526315/">
-    <img src="https://img.shields.io/badge/LinkedIn-1A1025?style=for-the-badge&logo=linkedin&logoColor=C084FC" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1E2433?style=for-the-badge&logo=linkedin&logoColor=C8A2C8" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/Ameena-Begum/">
-    <img src="https://img.shields.io/badge/LeetCode-1A1025?style=for-the-badge&logo=leetcode&logoColor=C084FC" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-1E2433?style=for-the-badge&logo=leetcode&logoColor=C8A2C8" alt="LeetCode" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/ameenah_syed">
-    <img src="https://img.shields.io/badge/Instagram-1A1025?style=for-the-badge&logo=instagram&logoColor=C084FC" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-1E2433?style=for-the-badge&logo=instagram&logoColor=C8A2C8" alt="Instagram" />
   </a>
   &nbsp;
   <a href="mailto:ameena.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1A1025?style=for-the-badge&logo=gmail&logoColor=C084FC" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-1E2433?style=for-the-badge&logo=gmail&logoColor=C8A2C8" alt="Email" />
   </a>
 </p>
 
 <!-- TAGLINE PILL -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%97%8F%20Building%20Impactful%20Real--World%20Softwares-2E1065?style=for-the-badge&color=4C1D95" alt="Building Impactful Real-World Softwares" />
+  <img src="https://img.shields.io/badge/%E2%97%8F%20Building%20Impactful%20Real--World%20Softwares-2D2438?style=for-the-badge&color=6E517A" alt="Building Impactful Real-World Softwares" />
 </p>
 
 <br/>
@@ -47,7 +47,7 @@
 <!-- CONTRIBUTION HEATMAP -->
 <h3 align="center">💜 Live Contribution Heatmap</h3>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ameena-begum1&bg_color=0d1117&color=c084fc&line=a855f7&point=f3e8ff&area=true&area_color=5b21b6&hide_border=true" width="100%" alt="GitHub Contribution Heatmap" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ameena-begum1&theme=tokyonight" width="100%" alt="GitHub Contribution Graph" />
 </p>
 
 <br/>
@@ -73,11 +73,11 @@
 <!-- METRICS & STATS -->
 <h3 align="center">📈 My Metrics & Stats</h3>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ameena-begum1&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=c084fc&icon_color=a855f7&text_color=e2e8f0&border_color=3b1d5e&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ameena-begum1&layout=donut&theme=tokyonight&bg_color=0d1117&title_color=c084fc&text_color=e2e8f0&border_color=3b1d5e&langs_count=6" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ameena-begum1&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=C8A2C8&icon_color=B594B6&text_color=e2e8f0&border_color=6E517A&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ameena-begum1&layout=donut&theme=tokyonight&bg_color=0d1117&title_color=C8A2C8&text_color=e2e8f0&border_color=6E517A&langs_count=6" height="165" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ameena-begum1&theme=tokyonight&background=0d1117&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=e2e8f0&currStreakNum=f3e8ff&sideNums=f3e8ff&dates=94a3b8&border=3b1d5e" height="165" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=ameena-begum1&theme=tokyonight&background=0d1117&ring=B594B6&fire=C8A2C8&currStreakLabel=C8A2C8&sideLabels=e2e8f0&currStreakNum=F3E8FF&sideNums=F3E8FF&dates=94a3b8&border=6E517A" height="165" alt="GitHub Streak Stats" />
 </p>
 
 ---
@@ -86,5 +86,5 @@
 <p align="center">
   <sub><code>$ exit 0 — Building Impactful Real-World Softwares.</code></sub>
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=ameena-begum1&label=Profile%20Views&color=7c3aed&style=flat-square&labelColor=0d1117" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=ameena-begum1&label=Profile%20Views&color=6E517A&style=flat-square&labelColor=1E2433" alt="Profile Views" />
 </p>
