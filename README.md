@@ -44,16 +44,6 @@
 
 ---
 
-<!-- CONTRIBUTION HEATMAP -->
-<h3 align="center">💜 Live Contribution Heatmap</h3>
-<p align="center">
-  <img src="https://ghchart.rshah.org/B594B6/ameena-begum1" width="100%" alt="GitHub Contribution Heatmap" />
-</p>
-
-<br/>
-
----
-
 <!-- TECH STACK (LOGO-ONLY, CENTERED) -->
 <h3 align="center">💻 Tech Stack</h3>
 <p align="center">
