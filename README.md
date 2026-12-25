@@ -26,7 +26,7 @@
 
 <!-- TAGLINE PILL -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%97%8F%20Building%20Impactful%20Real--World%20Softwares-2D2438?style=for-the-badge&color=6E517A" alt="Building Impactful Real-World Softwares" />
+  <img src="https://img.shields.io/badge/%E2%97%8F%20Building%20Impactful%20Real--World%20Softwares-2D2438?style=for-the-badge&color=6E517A" alt="Building Impactful Real-World Solutions" />
 </p>
 
 <br/>
