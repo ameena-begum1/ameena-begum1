@@ -1,6 +1,8 @@
-<!-- HERO BANNER -->
+<!-- HEADER -->
+<h1 align="center">Ameena Begum ✨</h1>
+
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Ameena Begum - Software Engineer" />
+  <b>Software Engineer @ eSwiftSoftware | Full-Stack, Mobile &amp; AI</b>
 </p>
 
 <!-- SOCIAL LINKS -->
@@ -29,12 +31,18 @@
 
 <br/>
 
-<!-- WHOAMI CARD -->
+---
+
+<!-- WHOAMI -->
+<h3 align="center">~/whoami</h3>
+
 <p align="center">
-  <img src="./whoami.svg" width="100%" alt="About Ameena Begum" />
+  Software Engineer at <b>eSwiftSoftware</b>, building enterprise-grade solutions across web, mobile, backend systems, and AI integrations. I take ownership end-to-end—from architecture and development to deployment, release management, and client coordination. Lead Developer of <b>E-Cycle</b> (live on Google Play), <b>Smart India Hackathon 2024 Winner</b>, and former <b>Tech Captain at CSI-MJCET</b>. Always turning complex ideas into impactful products—and love playing chess off the clock.
 </p>
 
 <br/>
+
+---
 
 <!-- CONTRIBUTION HEATMAP -->
 <h3 align="center">💜 Live Contribution Heatmap</h3>
@@ -43,6 +51,8 @@
 </p>
 
 <br/>
+
+---
 
 <!-- TECH STACK (LOGO-ONLY, CENTERED) -->
 <h3 align="center">💻 Tech Stack</h3>
@@ -58,6 +68,8 @@
 
 <br/>
 
+---
+
 <!-- METRICS & STATS -->
 <h3 align="center">📈 My Metrics & Stats</h3>
 <p align="center">
@@ -67,6 +79,8 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ameena-begum1&theme=tokyonight&background=0d1117&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=e2e8f0&currStreakNum=f3e8ff&sideNums=f3e8ff&dates=94a3b8&border=3b1d5e" height="165" alt="GitHub Streak Stats" />
 </p>
+
+---
 
 <!-- FOOTER -->
 <p align="center">
