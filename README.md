@@ -37,7 +37,7 @@
 <h3 align="center">~/whoami</h3>
 
 <p align="center">
-  Software Engineer at <b>eSwiftSoftware</b>, building enterprise-grade solutions across web, mobile, backend systems, and AI integrations. I take ownership end-to-end—from architecture and development to deployment, release management, and client coordination. Lead Developer of <b>E-Cycle</b> (live on Google Play), <b>Smart India Hackathon 2024 Winner</b>, and former <b>Tech Captain at CSI-MJCET</b>. Always turning complex ideas into impactful products—and love playing chess off the clock.
+  Software Engineer at eSwiftSoftware, working across web, mobile, software and backend development, and AI integrations. I enjoy learning, building useful things, and being part of the journey from an idea to a working product. I've had some wonderful experiences along the way, including winning Smart India Hackathon 2024, contributing to E-Cycle (live on Google Play), and serving as Tech Captain at CSI-MJCET. Always curious, always learning, and excited about what's next! ✨
 </p>
 
 <br/>
