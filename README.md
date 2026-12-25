@@ -47,7 +47,7 @@
 <!-- CONTRIBUTION HEATMAP -->
 <h3 align="center">💜 Live Contribution Heatmap</h3>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ameena-begum1&theme=tokyonight" width="100%" alt="GitHub Contribution Graph" />
+  <img src="https://ghchart.rshah.org/B594B6/ameena-begum1" width="100%" alt="GitHub Contribution Heatmap" />
 </p>
 
 <br/>
