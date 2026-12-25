@@ -1,115 +1,94 @@
-<!-- HERO -->
-<h1 align="center">hey there 👋</h1>
+<!-- HERO BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:3b1d5e,100:5b21b6&height=185&section=header&text=Ameena%20Begum%20%E2%9C%A8&fontSize=42&fontColor=F3E8FF&fontAlignY=38&desc=Software%20Engineer%20%40%20eSwiftSoftware%20%7C%20Full-Stack%2C%20Mobile%20%26%20AI&descAlignY=63&descSize=16&descColor=D8B4FE" width="100%" alt="Ameena Begum - Software Engineer" />
+</p>
 
-<!-- CONNECT -->
-<p align="center"><b>Connect with me on</b></p>
-
-<!-- SOCIAL ICONS -->
+<!-- SOCIAL LINKS (4 ONLY) -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ameena-begum-3a8526315/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-1A1025?style=for-the-badge&logo=linkedin&logoColor=C084FC" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/ameenah_syed">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+  &nbsp;
   <a href="https://leetcode.com/u/Ameena-Begum/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+    <img src="https://img.shields.io/badge/LeetCode-1A1025?style=for-the-badge&logo=leetcode&logoColor=C084FC" alt="LeetCode" />
   </a>
-  <a href="https://medium.com/@ameenahsyed2003">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+  &nbsp;
+  <a href="https://www.instagram.com/ameenah_syed">
+    <img src="https://img.shields.io/badge/Instagram-1A1025?style=for-the-badge&logo=instagram&logoColor=C084FC" alt="Instagram" />
   </a>
+  &nbsp;
   <a href="mailto:ameena.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-1A1025?style=for-the-badge&logo=gmail&logoColor=C084FC" alt="Email" />
   </a>
 </p>
 
+<!-- TAGLINE PILL -->
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20Building%20Impactful%20Real--World%20Softwares-2E1065?style=for-the-badge&color=4C1D95" alt="Building Impactful Real-World Softwares" />
+</p>
+
+<br/>
+
 ---
 
-<h2 align="center">👤 whoami</h2>
-
-I am a ***final-year Computer Science student and software developer***, with a strong interest in building practical, real-world applications.
-
-I am a multiple hackathon winner, including ***Smart India Hackathon 2024***, where I gained hands-on experience solving problem statements under real constraints while collaborating closely with a team.
-
-I enjoy building ***production-ready mobile applications*** with solid backend systems, clean integrations, and scalable architectures. My experience includes ***full-stack mobile development***, where I have integrated AI/ML features, leveraged cloud services, and applied foundational blockchain concepts to solve real-world problems.
-
-I am the ***Lead Developer of E-Cycle***, a mobile application focused on sustainable e-waste management, currently available on the ***Google Play Store***, where I worked across the entire development lifecycle.
-
-Currently, I serve as the ***Tech Captain of CSI-MJCET***, leading technical initiatives, mentoring juniors, and actively supporting students in building and improving their technical projects.
+<!-- WHOAMI -->
+<h3 align="center"><code>~/whoami</code></h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ameena-begum1&label=Profile%20Views&color=blue&style=for-the-badge"/>
+  <code>
+    Software Engineer at <b>eSwiftSoftware</b>, building enterprise-grade solutions across web, mobile, backend systems, and AI integrations. I take ownership end-to-end—from architecture and development to deployment, release management, and client coordination. Lead Developer of <b>E-Cycle</b> (live on Google Play), <b>Smart India Hackathon 2024 Winner</b>, and former <b>Tech Captain at CSI-MJCET</b>. Always turning complex ideas into impactful products—and love playing chess off the clock.
+  </code>
+</p>
+
+<br/>
+
+---
+
+<!-- CONTRIBUTION HEATMAP -->
+<h3 align="center">💜 Live Contribution Heatmap</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ameena-begum1&bg_color=0d1117&color=c084fc&line=a855f7&point=f3e8ff&area=true&area_color=5b21b6&hide_border=true" width="100%" alt="GitHub Contribution Heatmap" />
+</p>
+
+<br/>
+
+---
+
+<!-- TECH STACK (LOGO-ONLY, CENTERED) -->
+<h3 align="center">💻 Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,dart,ts,js,nextjs,react,tailwind,html,css&theme=dark&perline=11" alt="Languages and Frontend Icons" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postman,flutter,androidstudio,postgres,mysql,mongodb,firebase,supabase&theme=dark&perline=11" alt="Backend, Mobile, and Database Icons" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,gcp,azure,netlify,git,github,vscode&theme=dark&perline=10" alt="AI, Cloud, and Developer Tools Icons" />
+</p>
+
+<br/>
+
+---
+
+<!-- METRICS & STATS -->
+<h3 align="center">📈 My Metrics & Stats</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ameena-begum1&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=c084fc&icon_color=a855f7&text_color=e2e8f0&border_color=3b1d5e&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ameena-begum1&layout=donut&theme=tokyonight&bg_color=0d1117&title_color=c084fc&text_color=e2e8f0&border_color=3b1d5e&langs_count=6" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ameena-begum1&theme=tokyonight&background=0d1117&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=e2e8f0&currStreakNum=f3e8ff&sideNums=f3e8ff&dates=94a3b8&border=3b1d5e" height="165" alt="GitHub Streak Stats" />
 </p>
 
 ---
 
-<h2 align="center">💻 Tech Stack</h2>
-
-<table align="center">
-<tr align="center">
-<td align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/></td>
-</tr>
-
-<tr align="center">
-<td align="center"><img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/API%20Integration-005571?style=for-the-badge&logo=swagger&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/></td>
-</tr>
-
-<tr align="center">
-<td align="center"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=swagger&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/></td>
-</tr>
-
-<tr align="center">
-<td align="center"><img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=opencv&logoColor=black"/></td>
-<td align="center"><img src="https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/RAG-4B0082?style=for-the-badge&logo=readthedocs&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></td>
-</tr>
-
-<tr align="center">
-<td align="center"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black"/></td>
-<td align="center"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/></td>
-</tr>
-
-<tr align="center">
-<td align="center"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7"/></td>
-<td align="center"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></td>
-<td align="center"><img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/></td>
-</tr>
-</table>
-
----
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<!-- <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=ameena-begum1&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true" />
-</p> -->
-
+<!-- FOOTER -->
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ameena-begum1&theme=blue-green&hide_border=false"/>
+  <sub><code>$ exit 0 — Building Impactful Real-World Softwares.</code></sub>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=ameena-begum1&label=Profile%20Views&color=7c3aed&style=flat-square&labelColor=0d1117" alt="Profile Views" />
 </p>
-
-<!-- <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=ameena-begum1&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p> -->
-
-
-<!-- Proudly crafted with custom tweaks over GPRM -->
